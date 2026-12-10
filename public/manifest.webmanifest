@@ -1,0 +1,33 @@
+{
+  "name": "CiteMind — Syllabus-Grounded Study AI",
+  "short_name": "CiteMind",
+  "description": "Index class PDFs and handwritten notes shared from WhatsApp for citation-backed AI study.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "/share-target",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "files": [
+        {
+          "name": "file",
+          "accept": ["application/pdf", ".pdf", "image/*"]
+        }
+      ]
+    }
+  }
+}
